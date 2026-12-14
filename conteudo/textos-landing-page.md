@@ -1,144 +1,47 @@
-# Textos da site (etapa 1, rascunho para revisão)
+# Textos do site Monograma (referência)
 
-> Marcações entre colchetes são para você preencher ou decidir.
-> Marca (provisória): **Monograma**. WhatsApp: **(47) 99222-1242** (wa.me/5547992221242).
+> Fonte da verdade é o `index.html`. Este arquivo resume a mensagem e as regras de linguagem.
+> Marca: **Monograma** · WhatsApp **(47) 99222-1242** · CNPJ 68.848.676/0001-73
 
-## Sugestões de nome (com .com.br a conferir)
+## Regras de linguagem
+- Nada de termos técnicos: "site" (não "landing page"), "modelo pronto" (não "template"), "visual" (não "design/layout"), "endereço do site" (não "domínio"), "site no ar" (não "hospedagem").
+- Frases curtas, tópicos no lugar de parágrafos.
 
-- Feito Único
-- Sob Medida Web
-- Molde Zero
-- Página Autoral
-- Origem Sites
+## Topo
+- **Título:** Sua empresa merece um site só seu.
+- **Apoio:** Feito do zero para o seu negócio, com seus serviços e pedidos direto no seu WhatsApp.
+- **Botões:** Quero meu site sob medida · Ver exemplos
+- **Selos:** Feito do zero, sem modelo pronto · Pronto em até 5 dias úteis · Menos de R$ 100 por mês
 
----
+## nº 01 · O problema
+- **Título:** O mundo ficou digital. E a sua empresa?
+- **Apoio:** Compras, pedidos, agendamentos: hoje tudo começa na internet. Quem não aparece, fica de fora.
+- O cliente procura no Google e não te encontra
+- O concorrente com site aparece primeiro
+- Quem não te conhece desconfia de quem não tem site
+- Catálogo espalhado em fotos e áudios no WhatsApp
+- Você responde as mesmas perguntas o dia todo
+- Suas vendas dependem só do boca a boca
+- **A boa notícia:** Estamos vivendo a digitalização de tudo. Isso é uma oportunidade: quem entra agora sai na frente. Não fique de fora.
 
-## 1. Topo (primeira dobra)
+## nº 02 · Modelo pronto x Monograma
+Site de modelo pronto veste todo mundo. E não cai bem em ninguém.
 
-**Título:** Sua empresa ainda não tem site? Comece com um que é só seu.
+## nº 03 · Especialista + inteligência artificial
+A tecnologia acelera. O especialista decide.
 
-**Subtítulo:** Criamos sites do zero, pensadas para a sua empresa, com o seu catálogo e o seu jeito de vender. Seu cliente encontra, conhece seus produtos e fecha o pedido direto no seu WhatsApp.
+## nº 04 · Como funciona (até 5 dias úteis)
+Conversa no WhatsApp → Planejamento → Criação do zero → Revisão → No ar
 
-**Botão principal:** Quero meu site sob medida →
-**Botão secundário:** Ver um exemplo
+## nº 05 · Resultados
+Mais pedidos · Mais confiança · Menos tempo no básico · Seu link em todo lugar
 
-**Selos abaixo dos botões:**
-- Feito do zero, sem template
-- No ar em até 5 dias úteis
-- Pedidos direto no WhatsApp
+## nº 06 · Exemplos (fictícios)
+Ondina Studio de Beleza · Torque Certo Auto Center · Esquina 24 Conveniência
 
----
+## nº 07 · Preço
+**12x de R$ 99,90 no cartão ou R$ 999,90 à vista no Pix** (≈ R$ 3,30 por dia).
+Inclui: site exclusivo feito do zero · no ar em até 5 dias úteis · apresentação e catálogo · botões de WhatsApp com mensagem pronta · funciona bem no celular · endereço próprio e site no ar por 1 ano (**renovação a definir**) · revisão antes de ir ao ar.
 
-## 2. O problema
-
-**Título:** Sem site, sua empresa fica invisível para quem ainda não te conhece.
-
-Hoje o cliente pesquisa no Google, clica no link do Instagram e quer ver produtos, preços e como comprar antes de chamar. Sem um site, ele não encontra essas respostas e acaba fechando com a concorrência.
-
-- ✗ Clientes que procuram no Google e não te encontram
-- ✗ Catálogo espalhado em fotos e áudios no WhatsApp
-- ✗ Menos confiança de quem está conhecendo sua empresa agora
-
-**E não adianta qualquer site.** Sites de template, com as mesmas fotos, cores e textos, fazem sua empresa parecer igual a todas as outras. Seu primeiro site precisa ter a cara do seu negócio.
-
----
-
-## 3. A solução
-
-**Título:** Um site pensado para um cliente só: você.
-
-Cada projeto começa do zero. Estudamos o seu negócio, o seu público e os seus produtos, e só então desenhamos a página. Nada é reaproveitado de outro cliente.
-
-- ✓ Design exclusivo, com a identidade da sua marca
-- ✓ Catálogo completo dos seus produtos ou serviços
-- ✓ Botões que levam o cliente direto para o seu WhatsApp, com a mensagem já pronta
-- ✓ Rápido no celular, onde está a maioria dos seus clientes
-
----
-
-## 4. Especialista + IA
-
-**Título:** A IA acelera. O especialista decide.
-
-Usamos inteligência artificial como ferramenta de apoio, para pesquisar, testar ideias e ganhar agilidade. Mas cada escolha de layout, texto e cor é feita por um especialista em criação de sites, olhando para o seu negócio. É isso que permite entregar rápido sem cair no genérico.
-
----
-
-## 5. Como funciona
-
-1. **Conversa no WhatsApp.** Você conta sobre a sua empresa, seus produtos e seus clientes.
-2. **Planejamento.** Definimos as seções, o catálogo e o estilo visual da sua página.
-3. **Criação do zero.** O especialista monta a página exclusiva, com apoio de IA.
-4. **Revisão.** Você vê o site e pede os ajustes.
-5. **No ar.** Em até 5 dias úteis sua página está publicada e recebendo clientes.
-
----
-
-## 6. Resultados para a empresa
-
-**Título:** Mais que bonito: um site que trabalha para você.
-
-- **Mais pedidos:** o cliente vê o catálogo e chama já sabendo o que quer.
-- **Mais confiança:** uma página profissional mostra que sua empresa é séria.
-- **Menos tempo respondendo o básico:** preços, fotos e informações já estão no site.
-- **Seu link em todo lugar:** Instagram, Google, cartão de visita e anúncios.
-
----
-
-## 7. Exemplo (demonstração)
-
-**Título:** Veja como fica na prática.
-Texto curto apresentando o site de demonstração (etapa 2), com botão "Abrir exemplo".
-
----
-
-## 8. Preço (único)
-
-**Site Monograma: 12x de R$ 99,90 no cartão ou R$ 999,90 à vista no Pix.**
-Mensagem central: por menos de R$ 100 por mês, mais confiança e mais clientes.
-
-- Site exclusivo, feito do zero para a sua empresa
-- Pronto e no ar em até 5 dias úteis
-- Apresentação da empresa e catálogo dos seus produtos ou serviços
-- Botões de pedido que abrem o seu WhatsApp com a mensagem pronta
-- Funciona bem no celular
-- Endereço próprio (www.suaempresa.com.br) e site no ar por 1 ano inclusos (a confirmar)
-- Revisão e ajustes antes de ir ao ar
-
-> Regra de linguagem: nada de termos técnicos. "Landing page" vira "site", "template" vira "modelo pronto", "domínio/hospedagem" vira "endereço do site / site no ar".
-
----
-
-## 9. Perguntas frequentes
-
-**Nunca tive site. Preciso entender de tecnologia?**
-Não. Você só conversa com a gente pelo WhatsApp e manda as informações e fotos. Cuidamos de todo o resto, inclusive domínio e hospedagem.
-
-**Vocês usam template?**
-Não. Cada página é desenhada do zero para a sua empresa.
-
-**Se vocês usam IA, o site não fica genérico?**
-Não. A IA ajuda em tarefas de apoio, mas o projeto, os textos e o visual são decididos por um especialista para o seu negócio.
-
-**Em quanto tempo fica pronto?**
-Em até 5 dias úteis depois que recebemos as informações e fotos.
-
-**Preciso ter domínio e hospedagem?**
-Não precisa. Podemos cuidar disso para você no plano mensal.
-
-**Consigo vender pelo site?**
-O cliente escolhe os produtos no site e finaliza o pedido com você pelo WhatsApp, do jeito que você já atende.
-
-**E se eu quiser mudar alguma coisa depois?**
-Você tem rodadas de ajuste incluídas, e no plano mensal fazemos pequenas atualizações.
-
----
-
-## 10. Chamada final
-
-**Título:** Sua empresa merece um site que só ela tem.
-**Texto:** Chame agora no WhatsApp e conte sobre o seu negócio. Sem compromisso.
-**Botão:** Falar com um especialista →
-
-**Mensagem pré-preenchida do WhatsApp:**
-"Olá! Vi o site da Monograma e quero uma site sob medida para minha empresa."
+## nº 08 · Perguntas frequentes
+Ver `index.html`.
