@@ -56,3 +56,18 @@
   if (btn) btn.addEventListener("click", () => document.body.classList.toggle("menu-open"));
   document.querySelectorAll(".menu a").forEach((a) => a.addEventListener("click", () => document.body.classList.remove("menu-open")));
 })();
+
+// Botão flutuante para voltar à Monograma, aparece depois de rolar a página
+(() => {
+  const bar = document.querySelector(".mono-back");
+  if (!bar) return;
+  const f = document.createElement("a");
+  f.className = "mono-float";
+  f.href = bar.getAttribute("href");
+  f.innerHTML = bar.querySelector("svg").outerHTML + "<span>← Monograma</span>";
+  f.setAttribute("aria-label", "Voltar para o site da Monograma");
+  document.body.appendChild(f);
+  const ver = () => f.classList.toggle("show", window.scrollY > 500);
+  window.addEventListener("scroll", ver, { passive: true });
+  ver();
+})();
