@@ -96,7 +96,7 @@ p { margin: 0 0 1em; }
 .nav__links a:hover { color: var(--accent); }
 
 /* Hero */
-.hero { padding: clamp(3rem, 8vw, 6.5rem) 0 clamp(3rem, 7vw, 6rem); overflow: hidden; }
+.hero { padding: clamp(2rem, 5vw, 4rem) 0 clamp(2rem, 5vw, 3.5rem); overflow: hidden; }
 .hero__grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 3rem; align-items: center; }
 .hero__ctas { display: flex; flex-wrap: wrap; gap: 1rem; margin: 2rem 0 1.8rem; }
 .badges { display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; list-style: none; padding: 0; margin: 0; font-size: .92rem; font-weight: 600; color: var(--ink-soft); }
@@ -122,10 +122,10 @@ p { margin: 0 0 1em; }
 @keyframes float { 50% { translate: 0 -10px; } }
 
 /* Seções */
-.section { padding: clamp(4rem, 9vw, 7rem) 0; }
+.section { padding: clamp(2.5rem, 5vw, 4rem) 0; }
 .section--dark { background: var(--ink); color: var(--paper); }
 .section--paper2 { background: var(--paper2); }
-.section__head { max-width: 760px; margin-bottom: 3rem; }
+.section__head { max-width: 760px; margin-bottom: 2rem; }
 
 .xlist { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; gap: 1rem; }
 .xlist li {
