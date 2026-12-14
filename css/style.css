@@ -411,3 +411,87 @@ h3 { font-size: 1.15rem; }
 .wa-float { width: 54px; height: 54px; }
 .wa-float svg { width: 28px; height: 28px; }
 @media (max-width: 980px) { .steps::before { left: 22px; } .steps li { grid-template-columns: 46px 1fr; } }
+
+/* ===== Identidade "planta sob medida" ===== */
+:root { --hand: "Caveat", "Segoe Print", cursive; --bp: #0d2f6e; }
+
+/* Prancheta do topo */
+.hero__art { aspect-ratio: auto; max-width: 460px; }
+.blueprint {
+  position: relative; border-radius: 14px; padding: 2.6rem 1.2rem 1.4rem;
+  background-color: var(--bp);
+  background-image:
+    linear-gradient(rgba(255,255,255,.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.09) 1px, transparent 1px),
+    linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px);
+  background-size: 50px 50px, 50px 50px, 10px 10px, 10px 10px;
+  box-shadow: 0 40px 80px -40px rgba(10,31,68,.7), inset 0 0 0 1px rgba(255,255,255,.15);
+  transform: rotate(-1.5deg);
+}
+.blueprint::before { content: ""; position: absolute; inset: 8px; border: 1px dashed rgba(255,255,255,.25); border-radius: 10px; pointer-events: none; }
+.blueprint__title { position: absolute; top: 12px; left: 18px; font-family: var(--hand); font-size: 1.25rem; color: #bfe0ff; }
+.blueprint__draw { width: 100%; height: auto; overflow: visible; }
+.bp-line { fill: none; stroke: #fff; stroke-width: 1.6; stroke-linecap: round; stroke-dasharray: 1000; stroke-dashoffset: 1000; animation: draw 2.4s ease forwards; }
+.bp-2 { animation-delay: .4s; } .bp-3 { animation-delay: .8s; } .bp-4 { animation-delay: 1.3s; } .bp-5 { animation-delay: 1.7s; }
+.bp-accent { stroke: #7cc4ff; stroke-width: 2.4; }
+.bp-fill { fill: rgba(255,255,255,.6); }
+.bp-dim line { stroke: #7cc4ff; stroke-width: 1; }
+.bp-dim text { fill: #bfe0ff; font-family: var(--hand); font-size: 17px; }
+.bp-dim { opacity: 0; animation: fade .8s 2.2s forwards; }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+@keyframes fade { to { opacity: 1; } }
+.tag { position: absolute; font-family: var(--hand); font-size: 1.2rem; color: #fff; background: var(--accent); padding: .1rem .7rem; border-radius: 6px; box-shadow: 0 8px 18px -8px rgba(0,0,0,.5); opacity: 0; animation: pop .5s forwards, float 6s ease-in-out infinite; }
+.tag--1 { top: 22%; right: -18px; transform: rotate(6deg); animation-delay: 2.4s, 3s; }
+.tag--2 { bottom: 16%; left: -22px; transform: rotate(-5deg); background: #7cc4ff; color: var(--ink); animation-delay: 2.7s, 3.3s; }
+.tag--3 { top: 47%; left: 4%; transform: rotate(-3deg); background: #1f9d55; animation-delay: 3s, 3.6s; }
+@keyframes pop { from { opacity: 0; scale: .6; } to { opacity: 1; scale: 1; } }
+.seal--mini { position: absolute; inset: auto -34px -34px auto; width: 120px; background: var(--paper); border-radius: 50%; box-shadow: 0 14px 30px -14px rgba(10,31,68,.6); }
+.seal--mini .seal__ring text { font-size: 15px; letter-spacing: 2.4px; }
+.seal--mini .seal__m { inset: 26%; }
+
+/* Notas escritas à mão */
+.note { font-family: var(--hand); font-size: 1.45rem; line-height: 1.1; color: var(--accent); margin: .4rem 0 0; transform: rotate(-2deg); }
+.note--hero { margin: -.4rem 0 1rem 1rem; }
+.note--price { color: #7cc4ff; font-size: 1.6rem; margin: -.2rem 0 .8rem; }
+.section__head .note { display: inline-block; }
+
+/* Numeração das seções, como em um molde */
+main { counter-reset: molde; }
+.section__head .eyebrow { counter-increment: molde; }
+.section__head .eyebrow::before { content: "nº " counter(molde, decimal-leading-zero); width: auto; border: 0; font-family: var(--hand); font-size: 1.35rem; letter-spacing: 0; text-transform: none; margin-right: .3rem; }
+
+/* Fundos de planta */
+.section--paper2 {
+  background-color: #f2f6ff;
+  background-image: linear-gradient(rgba(29,78,216,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(29,78,216,.07) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+.section--dark {
+  background-color: var(--ink);
+  background-image: linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Marcas de corte nos cantos dos cartões */
+.compare__card--good, .duo__card, .demo, .offer, .results__item { position: relative; }
+.compare__card--good::before, .duo__card::before, .demo::before, .results__item::before, .offer::before {
+  content: ""; position: absolute; inset: -9px; pointer-events: none; z-index: 2;
+  --c: var(--accent);
+  background:
+    linear-gradient(var(--c),var(--c)) top left / 14px 2px, linear-gradient(var(--c),var(--c)) top left / 2px 14px,
+    linear-gradient(var(--c),var(--c)) top right / 14px 2px, linear-gradient(var(--c),var(--c)) top right / 2px 14px,
+    linear-gradient(var(--c),var(--c)) bottom left / 14px 2px, linear-gradient(var(--c),var(--c)) bottom left / 2px 14px,
+    linear-gradient(var(--c),var(--c)) bottom right / 14px 2px, linear-gradient(var(--c),var(--c)) bottom right / 2px 14px;
+  background-repeat: no-repeat; opacity: .55; transition: inset .3s, opacity .3s;
+}
+.results__item::before { --c: #7cc4ff; }
+.compare__card--good:hover::before, .duo__card:hover::before, .demo:hover::before, .results__item:hover::before, .offer:hover::before { inset: -4px; opacity: 1; }
+.demo { overflow: visible; }
+.demo__shot { border-radius: var(--radius) var(--radius) 0 0; }
+.offer { overflow: visible; }
+.offer__price { border-radius: var(--radius) 0 0 var(--radius); }
+.offer__list { border-radius: 0 var(--radius) var(--radius) 0; }
+@media (max-width: 860px) { .offer__price { border-radius: var(--radius) var(--radius) 0 0; } .offer__list { border-radius: 0 0 var(--radius) var(--radius); } }
+@media (max-width: 980px) { .tag--1 { right: 0; } .tag--2 { left: 0; } .seal--mini { right: -6px; bottom: -20px; width: 96px; } }
+@media (prefers-reduced-motion: reduce) { .bp-line { stroke-dashoffset: 0; } .bp-dim, .tag { opacity: 1; } }
