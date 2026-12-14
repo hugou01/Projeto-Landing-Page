@@ -29,7 +29,7 @@
     .top .wrap { display:flex; align-items:center; justify-content:space-between; height:70px; position:relative; }
     .logo { display:flex; align-items:center; gap:.6rem; text-decoration:none; font-family:"Barlow Condensed"; font-weight:800; font-size:1.6rem; text-transform:uppercase; }
     .logo i { width:36px; height:36px; display:grid; place-items:center; background:var(--yellow); color:var(--black); font-style:normal; clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%); }
-    .menu { display:flex; align-items:center; gap:1.8rem; }
+    .menu { display:flex; align-items:center; gap:1.4rem; }
     .menu a { text-decoration:none; font-weight:600; color:var(--grey); }
     .menu a:hover { color:var(--yellow); }
     .menu .btn { padding:.5rem 1rem; font-size:1rem; color:var(--black); }
@@ -93,15 +93,15 @@
     .pay strong { display:block; font-family:"Barlow Condensed"; font-size:1.6rem; text-transform:uppercase; }
     .pay span { color:var(--grey); }
 
-    .loc { display:grid; grid-template-columns:1fr 1.3fr; border:2px solid #2d333c; }
-    .loc .info { padding:2.5rem; background:var(--steel); }
+    .loc { display:grid; grid-template-columns:1.25fr 1fr; border:2px solid #2d333c; }
+    .loc .info { padding:1.8rem 2rem; background:var(--steel); }
     .hours { width:100%; border-collapse:collapse; margin:1.2rem 0 1.8rem; }
     .hours td { padding:.55rem 0; border-bottom:1px solid #2d333c; }
     .hours td:last-child { text-align:right; font-weight:700; color:var(--yellow); }
 
     .final { background:var(--yellow); color:var(--black); text-align:center; }
     .final .btn-y { background:var(--black); color:var(--yellow); border-color:var(--black); }
-    footer.site { background:#08090b; color:var(--grey); padding:2rem 0; font-size:.9rem; }
+    footer.site { background:#08090b; color:var(--grey); padding:1rem 0; font-size:.8rem; }
     footer.site .wrap { display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; }
 
     @media (max-width:900px) {
@@ -126,6 +126,7 @@
         <a href="#como">Como funciona</a>
         <a href="#oficina">A oficina</a>
         <a href="#local">Localização</a>
+        <a class="back" href="../../index.html#exemplo">← Voltar à Monograma</a>
         <a class="btn btn-y" href="#orcamento">Orçamento</a>
       </nav>
       <button class="menu-btn" aria-label="Abrir menu">Menu ☰</button>
@@ -273,7 +274,7 @@
     </div>
   </section>
 
-  <section class="final">
+  <section class="final" style="padding:clamp(3rem,6vw,4.5rem) 0">
     <div class="wrap rv">
       <h2>Barulho estranho? <br>Luz acesa no painel?</h2>
       <p style="font-size:1.2rem;font-weight:600">Chame agora e fale direto com o mecânico.</p>

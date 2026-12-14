@@ -16,7 +16,7 @@ a { color: inherit; }
 .wa-float:hover { transform: scale(1.08); }
 .wa-float svg { width: 32px; height: 32px; }
 
-.map { width: 100%; height: 100%; min-height: 320px; border: 0; display: block; filter: saturate(.85); }
+.map { width: 100%; height: 100%; min-height: 220px; border: 0; display: block; filter: saturate(.85); }
 
 .status { display: inline-flex; align-items: center; gap: .45rem; font-weight: 700; }
 .status::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: currentColor; }
@@ -31,7 +31,7 @@ a { color: inherit; }
 .faq p { margin: .7rem 0 0; opacity: .85; }
 
 .menu-btn { display: none; background: none; border: 0; font: inherit; font-weight: 700; cursor: pointer; color: inherit; padding: .5rem; }
-@media (max-width: 860px) {
+@media (max-width: 1020px) {
   .menu-btn { display: block; }
   .menu { display: none !important; }
   body.menu-open .menu { display: flex !important; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; padding: 1rem 1.25rem 1.5rem; gap: 1rem; }
@@ -44,3 +44,7 @@ a { color: inherit; }
   .rv { opacity: 1; transform: none; transition: none; }
   * { animation: none !important; }
 }
+
+/* Link de volta para a Monograma na navbar */
+.menu a.back { font-size: .85rem; font-weight: 600; padding: .4rem .9rem; border: 1px solid currentColor; border-radius: 999px; opacity: .8; text-decoration: none; white-space: nowrap; }
+.menu a.back:hover { opacity: 1; }

@@ -90,12 +90,12 @@
     .pay { display:flex; flex-wrap:wrap; gap:.8rem; margin-top:1.5rem; }
     .pay span { border:3px solid var(--ink); border-radius:14px; padding:.7rem 1.1rem; font-weight:800; background:#fff; }
 
-    .loc { display:grid; grid-template-columns:1fr 1.3fr; border:3px solid var(--ink); border-radius:26px; overflow:hidden; box-shadow:8px 8px 0 var(--ink); background:#fff; }
-    .loc .info { padding:2.5rem; }
+    .loc { display:grid; grid-template-columns:1.25fr 1fr; border:3px solid var(--ink); border-radius:26px; overflow:hidden; box-shadow:8px 8px 0 var(--ink); background:#fff; }
+    .loc .info { padding:1.8rem 2rem; }
     .big24 { font-size:clamp(4rem,10vw,7rem); font-weight:900; color:var(--red); line-height:.9; margin:.5rem 0; }
 
     .final { background:var(--red); color:#fff; text-align:center; border-top:3px solid var(--ink); }
-    footer.site { background:var(--ink); color:rgba(255,255,255,.7); padding:2rem 0; font-size:.9rem; }
+    footer.site { background:var(--ink); color:rgba(255,255,255,.7); padding:1rem 0; font-size:.8rem; }
     footer.site .wrap { display:flex; flex-wrap:wrap; justify-content:space-between; gap:1rem; }
 
     @media (max-width:900px) {
@@ -121,6 +121,7 @@
         <a href="#servicos">Serviços</a>
         <a href="#pedido">Pedir agora</a>
         <a href="#local">Onde fica</a>
+        <a class="back" href="../../index.html#exemplo">← Voltar à Monograma</a>
       </nav>
       <button class="menu-btn" aria-label="Abrir menu">Menu ☰</button>
     </div>
@@ -240,7 +241,7 @@
     </div>
   </section>
 
-  <section class="final">
+  <section class="final" style="padding:clamp(3rem,6vw,4.5rem) 0">
     <div class="wrap rv">
       <h2>Faltou alguma coisa? <br><span style="color:var(--sun)">Chama a Esquina.</span></h2>
       <a class="btn btn-sun" style="margin-top:1rem" data-msg="Olá, Esquina 24! Quero fazer um pedido." href="#">Pedir pelo WhatsApp →</a>
