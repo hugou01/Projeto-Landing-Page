@@ -61,6 +61,7 @@
     .tabs { display:flex; flex-wrap:wrap; gap:.6rem; margin:2rem 0; }
     .tab { padding:.6rem 1.3rem; border-radius:999px; border:1px solid var(--plum); background:transparent; color:var(--plum); font:inherit; font-weight:500; cursor:pointer; }
     .tab.active { background:var(--plum); color:#fff; }
+    .tab:not(.active):hover { background:var(--rose); }
     .svc-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:1.2rem; }
     .svc { background:var(--cream); border-radius:20px; overflow:hidden; display:flex; flex-direction:column; transition:transform .3s, box-shadow .3s; }
     .svc:hover { transform:translateY(-5px); box-shadow:0 24px 50px -28px rgba(43,26,44,.5); }
@@ -145,7 +146,7 @@
       <h1>Cuidado que <em>se vê</em> no espelho.</h1>
       <p>Há 12 anos transformando cabelos no centro da cidade, com profissionais especializados e produtos de primeira linha. Agende pelo WhatsApp em menos de um minuto.</p>
       <div class="ctas">
-        <a class="btn btn-gold" href="#agendar">Agendar meu horário →</a>
+        <a class="btn btn-gold" href="#agendar">Agendar meu horário <span aria-hidden="true">→</span></a>
         <a class="btn btn-line" href="#servicos">Ver serviços</a>
       </div>
     </div>
@@ -245,7 +246,7 @@
         <label>Período
           <select name="periodo" data-label="Período"><option>Manhã</option><option>Tarde</option><option>Noite</option></select>
         </label>
-        <button class="btn btn-gold full" type="submit" style="justify-content:center">Enviar pelo WhatsApp →</button>
+        <button class="btn btn-gold full" type="submit" style="justify-content:center">Enviar pelo WhatsApp <span aria-hidden="true">→</span></button>
       </form>
     </div>
   </section>
@@ -263,7 +264,7 @@
             <tr><td>Sábado</td><td>8h às 17h</td></tr>
             <tr><td>Domingo</td><td>Fechado</td></tr>
           </table>
-          <a class="btn btn-gold" href="https://www.openstreetmap.org/?mlat=-26.3044&mlon=-48.8464#map=17/-26.3044/-48.8464" target="_blank" rel="noopener">Como chegar →</a>
+          <a class="btn btn-gold" href="https://www.openstreetmap.org/?mlat=-26.3044&mlon=-48.8464#map=17/-26.3044/-48.8464" target="_blank" rel="noopener">Como chegar <span aria-hidden="true">→</span></a>
         </div>
         <iframe class="map" title="Mapa da localização" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-48.8524%2C-26.3084%2C-48.8404%2C-26.3004&amp;layer=mapnik&amp;marker=-26.3044%2C-48.8464"></iframe>
       </div>
@@ -290,7 +291,7 @@
     <div class="wrap rv">
       <h2>Seu próximo <em>dia de cuidado</em> começa aqui.</h2>
       <p style="opacity:.85;font-size:1.15rem">Fale com a gente e reserve seu horário.</p>
-      <a class="btn btn-gold" style="margin-top:1rem" data-msg="Olá, Ondina! Gostaria de agendar um horário." href="#">Falar no WhatsApp →</a>
+      <a class="btn btn-gold" style="margin-top:1rem" data-msg="Olá, Ondina! Gostaria de agendar um horário." href="#">Falar no WhatsApp <span aria-hidden="true">→</span></a>
     </div>
   </section>
 

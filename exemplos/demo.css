@@ -48,3 +48,29 @@ a { color: inherit; }
 /* Link de volta para a Monograma na navbar */
 .menu a.back { font-size: .85rem; font-weight: 600; padding: .4rem .9rem; border: 1px solid currentColor; border-radius: 999px; opacity: .8; text-decoration: none; white-space: nowrap; }
 .menu a.back:hover { opacity: 1; }
+
+/* ===== Animações dos botões ===== */
+@keyframes btn-shine { from { transform: translateX(-120%) skewX(-20deg); } to { transform: translateX(220%) skewX(-20deg); } }
+@keyframes wa-pulse { 0% { box-shadow: 0 0 0 0 rgba(31,157,85,.55); } 70% { box-shadow: 0 0 0 18px rgba(31,157,85,0); } 100% { box-shadow: 0 0 0 0 rgba(31,157,85,0); } }
+@keyframes wa-wiggle { 0%, 88%, 100% { rotate: 0deg; } 91% { rotate: -12deg; } 94% { rotate: 10deg; } 97% { rotate: -6deg; } }
+.btn { position: relative; overflow: hidden; isolation: isolate; }
+.btn::after { content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 40%; background: linear-gradient(90deg, transparent, rgba(255,255,255,.45), transparent); transform: translateX(-120%) skewX(-20deg); pointer-events: none; z-index: 1; }
+.btn:hover::after { animation: btn-shine .75s ease; }
+.btn:active { transform: scale(.96); }
+.btn span[aria-hidden], .btn .arrow { display: inline-block; transition: transform .25s ease; }
+.btn:hover span[aria-hidden], .btn:hover .arrow { transform: translateX(5px); }
+.wa-float { animation: wa-pulse 2.2s infinite, wa-wiggle 6s ease-in-out infinite; }
+.wa-float:active { transform: scale(.92); }
+.menu a { transition: color .2s, opacity .2s, transform .2s; }
+.menu a:not(.btn):hover { transform: translateY(-2px); }
+.menu a.back { transition: background .25s, color .25s, transform .25s; }
+.menu a.back:hover { transform: translateX(-4px); }
+.menu-btn { transition: transform .2s; }
+.menu-btn:active { transform: scale(.92); }
+.faq summary { transition: color .2s, padding-left .25s; }
+.faq summary:hover { padding-left: .4rem; }
+.tab, .add, .chip { transition: transform .2s ease, background .2s, color .2s, box-shadow .2s; }
+.tab:hover, .chip:hover { transform: translateY(-2px); }
+.tab:active { transform: scale(.95); }
+.svc a, footer a { transition: color .2s, letter-spacing .2s; }
+.svc a:hover { letter-spacing: .03em; }
