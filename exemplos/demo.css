@@ -1,0 +1,46 @@
+/* Base compartilhada dos sites de exemplo */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { margin: 0; -webkit-font-smoothing: antialiased; line-height: 1.6; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+.wrap { width: min(100% - 2.5rem, 1180px); margin-inline: auto; }
+
+.demo-bar { background: #16140f; color: #f4efe6; font: 600 13px/1.4 system-ui, sans-serif; text-align: center; padding: .55rem 1rem; }
+.demo-bar a { color: #e8c766; }
+
+.rv { opacity: 0; transform: translateY(26px); transition: opacity .8s ease, transform .8s ease; }
+.rv.on { opacity: 1; transform: none; }
+
+.wa-float { position: fixed; right: 1.1rem; bottom: 1.1rem; z-index: 60; width: 60px; height: 60px; border-radius: 50%; display: grid; place-items: center; background: #1f9d55; color: #fff; box-shadow: 0 12px 28px -8px rgba(31,157,85,.7); transition: transform .2s; }
+.wa-float:hover { transform: scale(1.08); }
+.wa-float svg { width: 32px; height: 32px; }
+
+.map { width: 100%; height: 100%; min-height: 320px; border: 0; display: block; filter: saturate(.85); }
+
+.status { display: inline-flex; align-items: center; gap: .45rem; font-weight: 700; }
+.status::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: currentColor; }
+.status.is-open { color: #1f9d55; }
+.status.is-closed { color: #c0392b; }
+
+.faq details { border-bottom: 1px solid rgba(127,127,127,.25); padding: 1.1rem 0; }
+.faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 1rem; font-weight: 700; font-size: 1.08rem; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-size: 1.5rem; line-height: 1; transition: transform .25s; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq p { margin: .7rem 0 0; opacity: .85; }
+
+.menu-btn { display: none; background: none; border: 0; font: inherit; font-weight: 700; cursor: pointer; color: inherit; padding: .5rem; }
+@media (max-width: 860px) {
+  .menu-btn { display: block; }
+  .menu { display: none !important; }
+  body.menu-open .menu { display: flex !important; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; padding: 1rem 1.25rem 1.5rem; gap: 1rem; }
+}
+
+.photo-credit { font-size: 12px; opacity: .6; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .rv { opacity: 1; transform: none; transition: none; }
+  * { animation: none !important; }
+}

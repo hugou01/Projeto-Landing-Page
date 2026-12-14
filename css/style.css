@@ -281,3 +281,16 @@ p { margin: 0 0 1em; }
 .offer__label { margin: 0 0 .3rem; font-weight: 700; color: rgba(244,239,230,.75); }
 .offer__price .plan__price small { font-size: 1.2rem; }
 .offer__pix { font-size: 1.15rem; margin-bottom: 1.2rem; color: #e8c766; }
+
+/* Exemplos */
+.demos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+.demo { display: flex; flex-direction: column; text-decoration: none; background: #fff; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); transition: transform .35s, box-shadow .35s; }
+.demo:hover { transform: translateY(-6px); box-shadow: 0 30px 60px -35px rgba(22,20,15,.6); }
+.demo__shot { aspect-ratio: 4/3; display: flex; flex-direction: column; justify-content: flex-end; padding: 1.4rem; color: #fff;
+  background: linear-gradient(180deg, transparent 25%, color-mix(in srgb, var(--tone) 92%, transparent) 100%), var(--img) center/cover, var(--tone); transition: background-size .6s; }
+.demo__name { font-family: var(--sans); font-weight: 800; font-size: 2rem; line-height: 1; }
+.demo__shot small { opacity: .85; margin-top: .3rem; }
+.demo__body { padding: 1.4rem 1.5rem 1.6rem; display: flex; flex-direction: column; flex: 1; }
+.demo__body p { color: var(--ink-soft); flex: 1; }
+.demo__link { font-weight: 700; color: var(--accent); }
+@media (max-width: 980px) { .demos { grid-template-columns: 1fr; max-width: 520px; margin-inline: auto; } }
