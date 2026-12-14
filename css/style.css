@@ -329,3 +329,43 @@ p { margin: 0 0 1em; }
   .xlist--grid { grid-template-columns: 1fr; }
   .digital { grid-template-columns: 1fr; justify-items: start; }
 }
+
+/* ===== Alinhamento central e mais vida ===== */
+.section__head { margin-inline: auto; text-align: center; }
+.section__head .eyebrow { justify-content: center; }
+.section__head .eyebrow::after { content: ""; width: 28px; border-top: 2px dashed currentColor; }
+.section__head .lead { margin-inline: auto; }
+.faq { max-width: 780px; margin-inline: auto; }
+
+/* fundos com textura e brilho suave */
+.section { position: relative; overflow: hidden; }
+.section > .container { position: relative; z-index: 1; }
+.section--dark::before, .section--dark::after { content: ""; position: absolute; width: 520px; height: 520px; border-radius: 50%; filter: blur(90px); opacity: .28; pointer-events: none; animation: drift 14s ease-in-out infinite alternate; }
+.section--dark::before { background: var(--accent); top: -180px; left: -160px; }
+.section--dark::after { background: #e8c766; bottom: -220px; right: -160px; opacity: .14; animation-delay: -7s; }
+.section--paper2 { background-image: radial-gradient(rgba(22,20,15,.08) 1px, transparent 1.4px); background-size: 22px 22px; }
+@keyframes drift { to { transform: translate(60px, 40px) scale(1.1); } }
+
+/* cartões com mais movimento */
+.xlist li { transition: transform .3s, background .3s, border-color .3s; }
+.xlist li:hover { transform: translateX(6px); background: rgba(244,239,230,.05); border-color: rgba(232,199,102,.5); }
+.compare__card { transition: transform .35s; }
+.compare__card--good:hover { transform: translateY(-6px) rotate(-.4deg); }
+.steps li { transition: transform .3s; }
+.steps li:hover { transform: translateY(-6px); }
+.steps li:hover .steps__n { background: var(--ink); color: var(--paper); }
+.steps__n { transition: background .3s, color .3s; }
+.steps { text-align: left; }
+
+/* Especialista + IA */
+.duo { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); align-items: center; gap: 1.2rem; max-width: 900px; margin-inline: auto; }
+.duo__card { background: var(--paper); border: 2px dashed var(--accent); border-radius: var(--radius); padding: 2rem; transition: transform .35s, box-shadow .35s; }
+.duo__card:hover { transform: translateY(-6px); box-shadow: 0 30px 60px -35px rgba(22,20,15,.5); }
+.duo__card--ink { background: var(--ink); color: var(--paper); border-color: #e8c766; }
+.duo__card h3 { font-size: 1.5rem; }
+.duo__card ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .7rem; }
+.duo__card li { display: flex; gap: .6rem; }
+.duo__card li::before { content: "✓"; color: var(--accent); font-weight: 800; }
+.duo__card--ink li::before { color: #e8c766; }
+.duo__plus { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--accent); color: #fff; font-family: var(--serif); font-size: 2rem; animation: spin 10s linear infinite; }
+@media (max-width: 760px) { .duo { grid-template-columns: 1fr; justify-items: center; } .duo__card { width: 100%; } }
