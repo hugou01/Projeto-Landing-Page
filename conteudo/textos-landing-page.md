@@ -15,9 +15,9 @@
 
 ## 1. Topo (primeira dobra)
 
-**Título:** Seu negócio não é genérico. Seu site também não deveria ser.
+**Título:** Sua empresa ainda não tem site? Comece com um que é só seu.
 
-**Subtítulo:** Criamos landing pages do zero, pensadas para a sua empresa, com o seu catálogo e o seu jeito de vender. Seu cliente conhece, escolhe e fecha o pedido direto no seu WhatsApp.
+**Subtítulo:** Criamos landing pages do zero, pensadas para a sua empresa, com o seu catálogo e o seu jeito de vender. Seu cliente encontra, conhece seus produtos e fecha o pedido direto no seu WhatsApp.
 
 **Botão principal:** Quero meu site sob medida →
 **Botão secundário:** Ver um exemplo
@@ -31,13 +31,15 @@
 
 ## 2. O problema
 
-**Título:** Site de template todo mundo tem. E todo mundo esquece.
+**Título:** Sem site, sua empresa fica invisível para quem ainda não te conhece.
 
-Sites prontos com as mesmas fotos, as mesmas cores e os mesmos textos fazem a sua empresa parecer igual à concorrência. O cliente entra, não vê nada de especial e vai embora sem chamar.
+Hoje o cliente pesquisa no Google, clica no link do Instagram e quer ver produtos, preços e como comprar antes de chamar. Sem um site, ele não encontra essas respostas e acaba fechando com a concorrência.
 
-- ✗ Visual que parece com mil outros sites
-- ✗ Textos genéricos que não falam do seu produto
-- ✗ Nenhum caminho claro para o cliente comprar
+- ✗ Clientes que procuram no Google e não te encontram
+- ✗ Catálogo espalhado em fotos e áudios no WhatsApp
+- ✗ Menos confiança de quem está conhecendo sua empresa agora
+
+**E não adianta qualquer site.** Sites de template, com as mesmas fotos, cores e textos, fazem sua empresa parecer igual a todas as outras. Seu primeiro site precisa ter a cara do seu negócio.
 
 ---
 
@@ -108,6 +110,9 @@ Texto curto apresentando o site de demonstração (etapa 2), com botão "Abrir e
 ---
 
 ## 9. Perguntas frequentes
+
+**Nunca tive site. Preciso entender de tecnologia?**
+Não. Você só conversa com a gente pelo WhatsApp e manda as informações e fotos. Cuidamos de todo o resto, inclusive domínio e hospedagem.
 
 **Vocês usam template?**
 Não. Cada página é desenhada do zero para a sua empresa.
