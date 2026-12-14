@@ -24,7 +24,7 @@
 
 **Selos abaixo dos botões:**
 - Feito do zero, sem template
-- No ar em 2 a 5 dias úteis
+- No ar em até 5 dias úteis
 - Pedidos direto no WhatsApp
 
 ---
@@ -70,7 +70,7 @@ Usamos inteligência artificial como ferramenta de apoio, para pesquisar, testar
 2. **Planejamento.** Definimos as seções, o catálogo e o estilo visual da sua página.
 3. **Criação do zero.** O especialista monta a página exclusiva, com apoio de IA.
 4. **Revisão.** Você vê o site e pede os ajustes.
-5. **No ar.** Em 2 a 5 dias úteis sua página está publicada e recebendo clientes.
+5. **No ar.** Em até 5 dias úteis sua página está publicada e recebendo clientes.
 
 ---
 
@@ -92,20 +92,17 @@ Texto curto apresentando o site de demonstração (etapa 2), com botão "Abrir e
 
 ---
 
-## 8. Pacotes (valores sugeridos, a validar)
+## 8. Plano (único)
 
-| | **Essencial** | **Profissional** (mais escolhido) | **Catálogo Completo** |
-|---|---|---|---|
-| Página exclusiva feita do zero | ✓ | ✓ | ✓ |
-| Botão de WhatsApp com mensagem pronta | ✓ | ✓ | ✓ |
-| Seções | até 4 | até 7 | ilimitadas |
-| Catálogo de produtos/serviços | até 6 itens | até 20 itens | até 60 itens, com categorias |
-| Pedido de item específico pelo WhatsApp | — | ✓ | ✓ |
-| Rodadas de ajuste | 1 | 2 | 3 |
-| Prazo | 2 dias úteis | 3 a 4 dias úteis | até 5 dias úteis |
-| **Valor sugerido** | **[R$ 697]** | **[R$ 1.297]** | **[R$ 1.997]** |
+**Site Monograma: R$ 99,90/mês no plano anual**, pago no Pix ou no cartão de crédito.
 
-**Adicional mensal opcional:** hospedagem + domínio .com.br + pequenas atualizações por **[R$ 59/mês]**.
+- Site exclusivo, feito do zero para a sua empresa
+- Pronto e no ar em até 5 dias úteis
+- Apresentação da empresa e catálogo dos seus produtos ou serviços
+- Botões de pedido que abrem o seu WhatsApp com a mensagem pronta
+- Versão otimizada para celular
+- Hospedagem e domínio .com.br inclusos
+- Ajustes na entrega e pequenas atualizações durante o plano
 
 ---
 
@@ -121,7 +118,7 @@ Não. Cada página é desenhada do zero para a sua empresa.
 Não. A IA ajuda em tarefas de apoio, mas o projeto, os textos e o visual são decididos por um especialista para o seu negócio.
 
 **Em quanto tempo fica pronto?**
-De 2 a 5 dias úteis depois que recebemos as informações e fotos.
+Em até 5 dias úteis depois que recebemos as informações e fotos.
 
 **Preciso ter domínio e hospedagem?**
 Não precisa. Podemos cuidar disso para você no plano mensal.
