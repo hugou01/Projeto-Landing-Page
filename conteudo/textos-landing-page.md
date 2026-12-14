@@ -1,7 +1,7 @@
 # Textos da landing page (etapa 1, rascunho para revisão)
 
 > Marcações entre colchetes são para você preencher ou decidir.
-> Nome provisório da marca: **[MARCA]**. WhatsApp: **[NÚMERO]**.
+> Marca (provisória): **Monograma**. WhatsApp: **(47) 99222-1242** (wa.me/5547992221242).
 
 ## Sugestões de nome (com .com.br a conferir)
 
@@ -141,4 +141,4 @@ Você tem rodadas de ajuste incluídas, e no plano mensal fazemos pequenas atual
 **Botão:** Falar com um especialista →
 
 **Mensagem pré-preenchida do WhatsApp:**
-"Olá! Vi o site da [MARCA] e quero uma landing page sob medida para minha empresa."
+"Olá! Vi o site da Monograma e quero uma landing page sob medida para minha empresa."
