@@ -1,4 +1,4 @@
-# Textos da landing page (etapa 1, rascunho para revisão)
+# Textos da site (etapa 1, rascunho para revisão)
 
 > Marcações entre colchetes são para você preencher ou decidir.
 > Marca (provisória): **Monograma**. WhatsApp: **(47) 99222-1242** (wa.me/5547992221242).
@@ -17,7 +17,7 @@
 
 **Título:** Sua empresa ainda não tem site? Comece com um que é só seu.
 
-**Subtítulo:** Criamos landing pages do zero, pensadas para a sua empresa, com o seu catálogo e o seu jeito de vender. Seu cliente encontra, conhece seus produtos e fecha o pedido direto no seu WhatsApp.
+**Subtítulo:** Criamos sites do zero, pensadas para a sua empresa, com o seu catálogo e o seu jeito de vender. Seu cliente encontra, conhece seus produtos e fecha o pedido direto no seu WhatsApp.
 
 **Botão principal:** Quero meu site sob medida →
 **Botão secundário:** Ver um exemplo
@@ -92,17 +92,20 @@ Texto curto apresentando o site de demonstração (etapa 2), com botão "Abrir e
 
 ---
 
-## 8. Plano (único)
+## 8. Preço (único)
 
-**Site Monograma: R$ 99,90/mês no plano anual**, pago no Pix ou no cartão de crédito.
+**Site Monograma: 12x de R$ 99,90 no cartão ou R$ 999,90 à vista no Pix.**
+Mensagem central: por menos de R$ 100 por mês, mais confiança e mais clientes.
 
 - Site exclusivo, feito do zero para a sua empresa
 - Pronto e no ar em até 5 dias úteis
 - Apresentação da empresa e catálogo dos seus produtos ou serviços
 - Botões de pedido que abrem o seu WhatsApp com a mensagem pronta
-- Versão otimizada para celular
-- Hospedagem e domínio .com.br inclusos
-- Ajustes na entrega e pequenas atualizações durante o plano
+- Funciona bem no celular
+- Endereço próprio (www.suaempresa.com.br) e site no ar por 1 ano inclusos (a confirmar)
+- Revisão e ajustes antes de ir ao ar
+
+> Regra de linguagem: nada de termos técnicos. "Landing page" vira "site", "template" vira "modelo pronto", "domínio/hospedagem" vira "endereço do site / site no ar".
 
 ---
 
@@ -138,4 +141,4 @@ Você tem rodadas de ajuste incluídas, e no plano mensal fazemos pequenas atual
 **Botão:** Falar com um especialista →
 
 **Mensagem pré-preenchida do WhatsApp:**
-"Olá! Vi o site da Monograma e quero uma landing page sob medida para minha empresa."
+"Olá! Vi o site da Monograma e quero uma site sob medida para minha empresa."

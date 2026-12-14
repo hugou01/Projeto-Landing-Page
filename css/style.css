@@ -278,3 +278,6 @@ p { margin: 0 0 1em; }
   .offer { grid-template-columns: 1fr; }
   .offer__price { border-radius: var(--radius) var(--radius) 0 0; }
 }
+.offer__label { margin: 0 0 .3rem; font-weight: 700; color: rgba(244,239,230,.75); }
+.offer__price .plan__price small { font-size: 1.2rem; }
+.offer__pix { font-size: 1.15rem; margin-bottom: 1.2rem; color: #e8c766; }
