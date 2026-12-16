@@ -20,3 +20,17 @@ document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
 
 const ano = document.getElementById("ano");
 if (ano) ano.textContent = new Date().getFullYear();
+
+// Menu lateral do celular
+const toggle = document.querySelector(".nav__toggle");
+const drawer = document.getElementById("menu-lateral");
+if (toggle && drawer) {
+  const abrir = (sim) => {
+    document.body.classList.toggle("menu-aberto", sim);
+    toggle.setAttribute("aria-expanded", String(sim));
+    drawer.setAttribute("aria-hidden", String(!sim));
+  };
+  toggle.addEventListener("click", () => abrir(true));
+  document.querySelectorAll("[data-fechar-menu], .drawer a").forEach((el) => el.addEventListener("click", () => abrir(false)));
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") abrir(false); });
+}
