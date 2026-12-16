@@ -21,7 +21,7 @@
     .hero h1 em, .book h2 em, .final h2 em { color:#e3c48f; }
     .hero h1, .hero p, .hero .kicker { text-shadow:0 2px 18px rgba(0,0,0,.45); }
     .kicker { font-size:.8rem; letter-spacing:.25em; text-transform:uppercase; color:var(--gold-dark); font-weight:600; margin-bottom:1rem; display:block; }
-    section { padding:clamp(4rem,9vw,7rem) 0; }
+    section { padding:clamp(2.4rem,6vw,4.5rem) 0; }
     .btn { display:inline-flex; align-items:center; gap:.5rem; padding:1rem 1.8rem; border-radius:999px; font-weight:600; text-decoration:none; border:1px solid transparent; transition:.25s; cursor:pointer; font-family:inherit; font-size:1rem; }
     .btn-gold { background:var(--gold); color:var(--plum); }
     .btn-gold:hover { background:#dcb985; transform:translateY(-2px); }
@@ -119,6 +119,17 @@
       .team { grid-template-columns:1fr; }
       .gallery { grid-template-columns:1fr 1fr; grid-auto-rows:160px; }
       form.card { grid-template-columns:1fr; }
+    }
+
+    @media (max-width:600px) {
+      .team { grid-template-columns:repeat(3,1fr); gap:.6rem; margin-top:1.4rem; }
+      .member .ph { width:72px; font-size:1.7rem; margin-bottom:.5rem; }
+      .member h3 { font-size:1.05rem; }
+      .member p { font-size:.78rem; line-height:1.35; }
+      .gallery { grid-auto-rows:130px; gap:.5rem; margin-top:1.4rem; }
+      .svc { border-radius:14px; }
+      .svc img { aspect-ratio:16/8; }
+      .svc div { padding:1rem 1.1rem 1.1rem; }
     }
   </style>
 </head>

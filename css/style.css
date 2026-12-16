@@ -567,3 +567,32 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 
 /* Prazo abaixo das etapas */
 .steps__foot { text-align: center; margin: 1.6rem auto 0; font-size: .9rem; color: var(--ink-soft); }
+
+/* ===== Celular: mais compacto e bonito (primeiro contato do cliente) ===== */
+.section { padding: clamp(1.8rem, 3.5vw, 2.6rem) 0; }
+@media (max-width: 720px) {
+  :root { --radius: 14px; }
+  .container { width: min(100% - 2rem, var(--max)); }
+  .section { padding: 2rem 0; }
+  .section__head { margin-bottom: 1.2rem; }
+  .hero { padding-top: 1.4rem; padding-bottom: 1.6rem; }
+  .hero__art { max-width: 300px; }
+  .seal--mini { width: 92px; inset: auto -18px -22px auto; }
+  .xlist { gap: .5rem; margin-top: 1.2rem; }
+  .xlist li { padding: .65rem .8rem; font-size: .92rem; gap: .7rem; }
+  .xlist li::before { width: 22px; height: 22px; font-size: .9rem; }
+  .digital { margin-top: 1.2rem; padding: 1.1rem 1.2rem; gap: .8rem; }
+  .digital__text { font-size: 1.15rem; }
+  .compare { gap: 1rem; }
+  .compare__card { padding: 1.3rem 1.2rem; }
+  .howto { margin-top: 1.2rem; padding: 1.1rem .9rem; }
+  .howto__item { padding: .75rem .9rem; }
+  .duo__plus { width: 40px; height: 40px; font-size: 1.5rem; }
+  .author { padding: 1.4rem 1.2rem; gap: 1rem; }
+  .author__mark { width: 72px; height: 72px; font-size: 1.7rem; box-shadow: 0 0 0 4px var(--paper), 0 0 0 6px var(--accent); }
+  .offer__price { padding: 2.4rem 1.4rem 1.6rem; }
+  .offer__list { padding: 1.4rem; }
+  .demo__body { padding: 1rem 1.1rem 1.1rem; }
+  .faq summary { padding-block: .85rem; }
+  .final { padding: 2.4rem 0; }
+}
