@@ -309,12 +309,13 @@
 
   <script>
     {
-      const U = (id) => `../../img/fotos/salao/${id}.jpg`;
+      const U = (id) => id.startsWith("http") ? id : `../../img/fotos/salao/${id}.jpg`;
+      const UNS = (id) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=900&q=70`;
       const SERVICOS = {
         "Cabelo": [
-          { n:"Corte feminino", d:"Avaliação do formato do rosto, lavagem e finalização com escova.", p:"a partir de R$ 90", t:"1h", img:"1634449571010-02389ed0f9b0" },
+          { n:"Corte feminino", d:"Avaliação do formato do rosto, lavagem e finalização com escova.", p:"a partir de R$ 90", t:"1h", img:"1560869713-7d0a29430803" },
           { n:"Escova modelada", d:"Escova com volume ou lisa, com produtos de proteção térmica.", p:"a partir de R$ 60", t:"50 min", img:"1580618672591-eb180b1a973f" },
-          { n:"Hidratação profunda", d:"Tratamento para cabelos ressecados, com máscara e vapor.", p:"a partir de R$ 80", t:"1h", img:"1560869713-7d0a29430803" },
+          { n:"Hidratação profunda", d:"Tratamento para cabelos ressecados, com máscara e vapor.", p:"a partir de R$ 80", t:"1h", img:"1634449571010-02389ed0f9b0" },
         ],
         "Cor": [
           { n:"Coloração", d:"Cobertura de brancos ou mudança de tom, com teste de mecha.", p:"a partir de R$ 150", t:"2h", img:"1595475884562-073c30d45670" },
@@ -325,8 +326,8 @@
           { n:"Barba completa", d:"Toalha quente, navalha e hidratação.", p:"R$ 45", t:"30 min", img:"1599351431202-1e0f0137899a" },
         ],
         "Unhas e estética": [
-          { n:"Manicure e pedicure", d:"Cutilagem, esmaltação comum ou em gel.", p:"a partir de R$ 50", t:"1h", img:"1621605815971-fbc98d665033" },
-          { n:"Design de sobrancelhas", d:"Mapeamento do rosto e design com pinça ou linha.", p:"R$ 40", t:"30 min", img:"1633681926022-84c23e8cb2d6" },
+          { n:"Manicure e pedicure", d:"Cutilagem, esmaltação comum ou em gel.", p:"a partir de R$ 50", t:"1h", img:UNS("1457972729786-0411a3b2b626") },
+          { n:"Design de sobrancelhas", d:"Mapeamento do rosto e design com pinça ou linha.", p:"R$ 40", t:"30 min", img:UNS("1783013951101-2d9ed3eac234") },
         ],
       };
       const cats = Object.keys(SERVICOS);
