@@ -18,7 +18,7 @@
     h2 { font-size:clamp(2.3rem,5vw,3.8rem); }
     .hl { background:linear-gradient(transparent 58%, var(--sun) 58%); padding:0 .1em; }
     .pill { display:inline-block; background:var(--ink); color:var(--sun); font-weight:700; font-size:.85rem; letter-spacing:.08em; text-transform:uppercase; padding:.4rem .9rem; border-radius:999px; margin-bottom:1.2rem; }
-    section { padding:clamp(4rem,9vw,7rem) 0; }
+    section { padding:clamp(2.4rem,6vw,4.5rem) 0; }
     .btn { display:inline-flex; align-items:center; gap:.5rem; padding:1rem 1.7rem; border-radius:16px; font:inherit; font-weight:800; font-size:1.05rem; text-decoration:none; cursor:pointer; border:3px solid var(--ink); box-shadow:5px 5px 0 var(--ink); transition:transform .15s, box-shadow .15s; }
     .btn:hover { transform:translate(-2px,-2px); box-shadow:7px 7px 0 var(--ink); }
     .btn:active { transform:translate(3px,3px) !important; box-shadow:2px 2px 0 var(--ink); }
@@ -107,6 +107,10 @@
       .sticker { left:-6px; }
       form.card { grid-template-columns:1fr; }
       .polaroids { height:360px; }
+    }
+
+    @media (max-width:600px) {
+      section { padding:2.2rem 0; }
     }
   </style>
 </head>
