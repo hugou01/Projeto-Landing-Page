@@ -1,6 +1,6 @@
 # Monograma — landing page
 
-Landing page da Monograma, que vende landing pages feitas do zero para pequenos negócios.
+Landing page do Monograma, que vende landing pages feitas do zero para pequenos negócios.
 
 - `index.html` — página principal
 - `exemplos/` — sites de demonstração (salão, mecânica e conveniência)
