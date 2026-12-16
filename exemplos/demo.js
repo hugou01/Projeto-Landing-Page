@@ -64,8 +64,8 @@
   const f = document.createElement("a");
   f.className = "mono-float";
   f.href = bar.getAttribute("href");
-  f.innerHTML = bar.querySelector("svg").outerHTML + "<span>← Monograma</span>";
-  f.setAttribute("aria-label", "Voltar para o site da Monograma");
+  f.innerHTML = "<span aria-hidden=\"true\">←</span> Voltar à página inicial";
+  f.setAttribute("aria-label", "Voltar à página inicial da Monograma");
   document.body.appendChild(f);
   const ver = () => f.classList.toggle("show", window.scrollY > 500);
   window.addEventListener("scroll", ver, { passive: true });
