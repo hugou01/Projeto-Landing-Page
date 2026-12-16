@@ -38,7 +38,7 @@
     body.menu-open .menu { background:var(--plum); }
 
     .hero { position:relative; min-height:min(88vh, 860px); display:grid; align-items:end; color:#fff; padding:0 0 clamp(3rem,8vw,6rem);
-      background:linear-gradient(180deg,rgba(43,26,44,.15) 0%,rgba(43,26,44,.55) 55%,rgba(43,26,44,.95) 100%), url("https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?auto=format&fit=crop&w=2000&q=70") center/cover; }
+      background:linear-gradient(180deg,rgba(43,26,44,.15) 0%,rgba(43,26,44,.55) 55%,rgba(43,26,44,.95) 100%), url("../../img/fotos/salao/1633681926022-84c23e8cb2d6.jpg") center/cover; }
     .hero h1 { font-size:clamp(3rem,8vw,6.4rem); max-width:12ch; }
     .hero p { font-size:1.2rem; max-width:46ch; opacity:.9; }
     .hero .ctas { display:flex; flex-wrap:wrap; gap:1rem; margin-top:2rem; }
@@ -106,7 +106,7 @@
     .hours td { padding:.5rem 0; border-bottom:1px dashed var(--rose); }
     .hours td:last-child { text-align:right; font-weight:500; }
 
-    .final { text-align:center; color:#fff; background:linear-gradient(rgba(43,26,44,.8),rgba(43,26,44,.85)), url("https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=1800&q=70") center/cover; }
+    .final { text-align:center; color:#fff; background:linear-gradient(rgba(43,26,44,.8),rgba(43,26,44,.85)), url("../../img/fotos/salao/1560869713-7d0a29430803.jpg") center/cover; }
     .faq p { color:var(--text); opacity:1; }
     .final h2 { font-size:clamp(2.6rem,6vw,4.6rem); }
     footer.site { background:#1e121f; color:rgba(255,255,255,.65); padding:1rem 0; font-size:.8rem; }
@@ -167,8 +167,8 @@
   <section id="sobre">
     <div class="wrap about">
       <div class="pics rv">
-        <img src="https://images.unsplash.com/photo-1634449571010-02389ed0f9b0?auto=format&fit=crop&w=900&q=70" alt="Cabeleireira cortando o cabelo de uma cliente" loading="lazy">
-        <img src="https://images.unsplash.com/photo-1595475884562-073c30d45670?auto=format&fit=crop&w=600&q=70" alt="Escovas, tesouras e pincel de tintura" loading="lazy">
+        <img src="../../img/fotos/salao/1634449571010-02389ed0f9b0.jpg" alt="Cabeleireira cortando o cabelo de uma cliente" loading="lazy">
+        <img src="../../img/fotos/salao/1595475884562-073c30d45670.jpg" alt="Escovas, tesouras e pincel de tintura" loading="lazy">
       </div>
       <div class="rv">
         <span class="kicker">Nossa história</span>
@@ -216,12 +216,12 @@
         <h2>Nosso espaço e <em>nosso trabalho</em>.</h2>
       </div>
       <div class="gallery rv">
-        <img class="tall" src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=700&q=70" alt="Escova modeladora em cliente" loading="lazy">
-        <img class="wide" src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=1100&q=70" alt="Cadeiras do salão de frente para espelhos redondos" loading="lazy">
-        <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=600&q=70" alt="Barbeiro secando o cabelo de um cliente" loading="lazy">
-        <img class="tall" src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=700&q=70" alt="Barbeiro fazendo acabamento com navalha" loading="lazy">
-        <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=600&q=70" alt="Modelagem de cachos com bobes" loading="lazy">
-        <img class="wide" src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1100&q=70" alt="Máquinas, tesoura e produtos sobre uma bancada" loading="lazy">
+        <img class="tall" src="../../img/fotos/salao/1580618672591-eb180b1a973f.jpg" alt="Escova modeladora em cliente" loading="lazy">
+        <img class="wide" src="../../img/fotos/salao/1600948836101-f9ffda59d250.jpg" alt="Cadeiras do salão de frente para espelhos redondos" loading="lazy">
+        <img src="../../img/fotos/salao/1605497788044-5a32c7078486.jpg" alt="Barbeiro secando o cabelo de um cliente" loading="lazy">
+        <img class="tall" src="../../img/fotos/salao/1599351431202-1e0f0137899a.jpg" alt="Barbeiro fazendo acabamento com navalha" loading="lazy">
+        <img src="../../img/fotos/salao/1560869713-7d0a29430803.jpg" alt="Modelagem de cachos com bobes" loading="lazy">
+        <img class="wide" src="../../img/fotos/salao/1621605815971-fbc98d665033.jpg" alt="Máquinas, tesoura e produtos sobre uma bancada" loading="lazy">
       </div>
     </div>
   </section>
@@ -301,7 +301,7 @@
   <footer class="site">
     <div class="wrap">
       <span>© Ondina Studio de Beleza · Exemplo fictício feito pela <a href="../../index.html">Monograma</a></span>
-      <span class="photo-credit">Fotos: Unsplash</span>
+      <span class="photo-credit">Fotos: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></span>
     </div>
   </footer>
 
@@ -309,7 +309,7 @@
 
   <script>
     {
-      const U = (id, w = 800) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=70`;
+      const U = (id) => `../../img/fotos/salao/${id}.jpg`;
       const SERVICOS = {
         "Cabelo": [
           { n:"Corte feminino", d:"Avaliação do formato do rosto, lavagem e finalização com escova.", p:"a partir de R$ 90", t:"1h", img:"1634449571010-02389ed0f9b0" },
