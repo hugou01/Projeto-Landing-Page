@@ -590,3 +590,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
   .faq summary { padding-block: .85rem; }
   .final { padding: 2.4rem 0; }
 }
+
+/* Quem somos: mesma logo da navbar */
+.author__mark--logo { background: var(--paper); background-image: none; color: var(--ink); }
+.author__mark--logo svg { width: 78%; height: 78%; }
