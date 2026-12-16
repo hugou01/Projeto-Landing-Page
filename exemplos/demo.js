@@ -1,4 +1,4 @@
-// Script compartilhado pelos sites de exemplo da Monograma.
+// Script compartilhado pelos sites de exemplo do Monograma.
 // Em um site real, WHATSAPP seria o número do cliente.
 (() => {
   const WHATSAPP = "5547992221242";
@@ -19,7 +19,7 @@
       const linhas = [...form.querySelectorAll("[name]")]
         .filter((f) => f.value.trim())
         .map((f) => `• ${f.dataset.label || f.name}: ${f.value.trim()}`);
-      const msg = `${form.dataset.wa}\n\n${linhas.join("\n")}\n\n(Mensagem de teste do site de exemplo ${NEGOCIO}, criado pela Monograma)`;
+      const msg = `${form.dataset.wa}\n\n${linhas.join("\n")}\n\n(Mensagem de teste do site de exemplo ${NEGOCIO}, criado pelo Monograma)`;
       window.open(wa(msg), "_blank", "noopener");
     });
   });

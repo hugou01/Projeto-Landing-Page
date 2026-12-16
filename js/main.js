@@ -1,9 +1,9 @@
-// Número do WhatsApp da Monograma (DDI + DDD + número, só dígitos)
+// Número do WhatsApp do Monograma (DDI + DDD + número, só dígitos)
 const WHATSAPP = "5547992221242";
 
 // Todos os elementos .js-wa abrem o WhatsApp com a mensagem do data-msg
 document.querySelectorAll(".js-wa").forEach((el) => {
-  const msg = el.dataset.msg || "Olá! Vim pelo site da Monograma.";
+  const msg = el.dataset.msg || "Olá! Vim pelo site do Monograma.";
   el.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
   el.target = "_blank";
   el.rel = "noopener";
