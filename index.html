@@ -44,9 +44,30 @@
         <a href="#plano">Preço</a>
         <a href="#duvidas">Dúvidas</a>
       </nav>
-      <a class="btn btn--small btn--ink js-wa" data-msg="Olá! Vi o site do Monograma e quero um site sob medida para minha empresa." href="#">Conversar</a>
+      <div class="nav__actions">
+        <a class="btn btn--small btn--ink js-wa" data-msg="Olá! Vi o site do Monograma e quero um site sob medida para minha empresa." href="#">Conversar no WhatsApp</a>
+        <button class="nav__toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-lateral"><span></span><span></span><span></span></button>
+      </div>
     </div>
   </header>
+
+  <!-- Menu lateral (celular) -->
+  <div class="drawer__bg" data-fechar-menu></div>
+  <aside class="drawer" id="menu-lateral" aria-label="Menu" aria-hidden="true">
+    <div class="drawer__top">
+      <span class="brand"><svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true"><use href="#monogram"/></svg><span class="brand__name">Monograma</span></span>
+      <button class="drawer__close" type="button" aria-label="Fechar menu" data-fechar-menu>×</button>
+    </div>
+    <nav class="drawer__links" aria-label="Seções">
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#exemplo">Exemplos</a>
+      <a href="#quem-faz">Quem somos</a>
+      <a href="#plano">Preço</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="btn btn--accent btn--block js-wa" data-msg="Olá! Vi o site do Monograma e quero um site sob medida para minha empresa." href="#">Conversar no WhatsApp <span aria-hidden="true">→</span></a>
+    <p class="drawer__note">Menos de R$ 100 por mês · pronto em até 5 dias úteis</p>
+  </aside>
 
   <main id="topo">
 

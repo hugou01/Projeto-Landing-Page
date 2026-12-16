@@ -594,3 +594,31 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 /* Quem somos: mesma logo da navbar */
 .author__mark--logo { background: var(--paper); background-image: none; color: var(--ink); }
 .author__mark--logo svg { width: 78%; height: 78%; }
+
+/* ===== Menu lateral do celular ===== */
+.nav__actions { display: flex; align-items: center; gap: .5rem; }
+.nav__toggle { display: none; width: 42px; height: 42px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); cursor: pointer; padding: 0; place-content: center; gap: 4px; }
+.nav__toggle span { display: block; width: 18px; height: 2px; margin-inline: auto; background: var(--ink); border-radius: 2px; }
+.drawer, .drawer__bg { display: none; }
+@media (max-width: 720px) {
+  .nav__toggle { display: grid; }
+  .nav .btn--small { padding: .55rem .85rem; font-size: .78rem; white-space: nowrap; }
+  .brand__name { font-size: 1.2rem; }
+  .brand { gap: .4rem; }
+  .drawer, .drawer__bg { display: block; }
+  .drawer__bg { position: fixed; inset: 0; z-index: 90; background: rgba(10,31,68,.45); opacity: 0; pointer-events: none; transition: opacity .3s; }
+  .drawer { position: fixed; top: 0; right: 0; bottom: 0; z-index: 100; width: min(82vw, 320px); padding: 1rem 1.2rem 1.5rem; background: var(--paper); box-shadow: -20px 0 50px -20px rgba(10,31,68,.5); transform: translateX(105%); transition: transform .35s ease; display: flex; flex-direction: column; gap: 1.2rem; overflow-y: auto; }
+  body.menu-aberto .drawer { transform: none; }
+  body.menu-aberto .drawer__bg { opacity: 1; pointer-events: auto; }
+  body.menu-aberto { overflow: hidden; }
+  .drawer__top { display: flex; align-items: center; justify-content: space-between; padding-bottom: .8rem; border-bottom: 2px dashed var(--line); }
+  .drawer__close { width: 40px; height: 40px; border: 0; border-radius: 50%; background: var(--paper2); color: var(--ink); font-size: 1.6rem; line-height: 1; cursor: pointer; }
+  .drawer__links { display: grid; }
+  .drawer__links a { padding: .85rem .2rem; border-bottom: 1px solid var(--line); color: var(--ink); text-decoration: none; font-weight: 700; font-size: 1.05rem; display: flex; justify-content: space-between; }
+  .drawer__links a::after { content: "→"; color: var(--accent); }
+  .drawer .btn { margin-top: auto; }
+  .drawer__note { margin: 0; text-align: center; font-size: .82rem; color: var(--ink-soft); }
+}
+@media (max-width: 380px) {
+  .brand__name { display: none; }
+}
