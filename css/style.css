@@ -539,3 +539,12 @@ main { counter-reset: molde; }
 /* Navegação pelo teclado */
 a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid #7cc4ff; outline-offset: 3px; border-radius: 6px; }
 .btn:focus-visible { outline-offset: 4px; border-radius: 999px; }
+
+/* Linha do "Como funciona": liga exatamente o centro da 1ª à última etapa */
+.steps { gap: 1rem; }
+.steps::before { left: 23px; right: calc((100% - 4rem) / 5 - 23px); top: 23px; }
+/* Cursor normal (seta) em cartões que só animam e não são clicáveis */
+.steps li, .duo__card, .compare__card, .xlist li, .author, .offer__list, .badges li { cursor: default; }
+@media (max-width: 980px) {
+  .steps::before { left: 22px; right: auto; top: 23px; bottom: 23px; }
+}

@@ -4,14 +4,14 @@
 > Marca: **Monograma** · WhatsApp **(47) 99222-1242** · CNPJ 68.848.676/0001-73
 
 ## Regras de linguagem
-- Nada de termos técnicos: "site" (não "landing page"), "modelo pronto" (não "template"), "visual" (não "design/layout"), "endereço do site" (não "domínio"), "site no ar" (não "hospedagem").
+- Nada de termos técnicos: "site" (não "landing page"), "genérico" (não "template" nem "modelo pronto"), "visual" (não "design/layout"), "endereço do site" (não "domínio"), "site no ar" (não "hospedagem").
 - Frases curtas, tópicos no lugar de parágrafos.
 
 ## Topo
 - **Título:** Sua empresa merece um site só seu.
 - **Apoio:** Feito do zero para o seu negócio, com seus serviços e pedidos direto no seu WhatsApp.
 - **Botões:** Quero meu site sob medida · Ver exemplos
-- **Selos:** Feito do zero, sem modelo pronto · Pronto em até 5 dias úteis · Menos de R$ 100 por mês
+- **Selos:** Feito do zero, nada genérico · Pronto em até 5 dias úteis · Menos de R$ 100 por mês
 
 ## nº 01 · O problema
 - **Título:** O mundo ficou digital. E a sua empresa?
@@ -24,8 +24,8 @@
 - Suas vendas dependem só do boca a boca
 - **A boa notícia:** Estamos vivendo a digitalização de tudo. Isso é uma oportunidade: quem entra agora sai na frente. Não fique de fora.
 
-## nº 02 · Modelo pronto x Monograma
-Site de modelo pronto veste todo mundo. E não cai bem em ninguém.
+## nº 02 · Site genérico x Monograma
+Site genérico serve para todo mundo. E não combina com ninguém.
 
 ## nº 03 · Especialista + inteligência artificial
 A tecnologia acelera. O especialista decide.
