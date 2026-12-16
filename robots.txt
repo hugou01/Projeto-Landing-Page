@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /exemplos/
+
+Sitemap: https://www.monograma.com.br/sitemap.xml

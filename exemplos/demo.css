@@ -95,3 +95,6 @@ a { color: inherit; }
 .mono-float.show { transform: none; opacity: 1; }
 .mono-float:hover { background: #2a5cf0; }
 .mono-float svg { width: 30px; height: 30px; background: #fff; color: #0a1f44; border-radius: 50%; padding: 3px; }
+
+/* Navegação pelo teclado */
+a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid #7cc4ff; outline-offset: 3px; }

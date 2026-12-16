@@ -41,7 +41,7 @@ Ondina Studio de Beleza · Torque Certo Auto Center · Esquina 24 Conveniência
 
 ## nº 07 · Preço
 **12x de R$ 99,90 no cartão ou R$ 999,90 à vista no Pix** (≈ R$ 3,30 por dia).
-Inclui: site exclusivo feito do zero · no ar em até 5 dias úteis · apresentação e catálogo · botões de WhatsApp com mensagem pronta · funciona bem no celular · endereço próprio e site no ar por 1 ano (**renovação a definir**) · revisão antes de ir ao ar.
+Inclui: site exclusivo feito do zero · no ar em até 5 dias úteis · apresentação e catálogo · botões de WhatsApp com mensagem pronta · funciona bem no celular · endereço próprio e site no ar · plano anual que renova pelo mesmo valor, sem reajuste · 12x sem juros (total R$ 1.198,80) · revisão antes de ir ao ar.
 
 ## nº 08 · Perguntas frequentes
 Ver `index.html`.
